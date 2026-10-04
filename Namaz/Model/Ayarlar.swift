@@ -97,6 +97,21 @@ extension EnvironmentValues {
     }
 }
 
+/// Bağ uygulamasının içinde çalışırken Ayarlar'daki "İleri seviyeyi aç" düğmesi buna bağlanır.
+/// Tek başına Namaz uygulamasında nil'dir ve düğme görünmez.
+struct IleriSeviyeEylemi {
+    let ac: () -> Void
+}
+
+private struct IleriSeviyeAnahtari: EnvironmentKey { static let defaultValue: IleriSeviyeEylemi? = nil }
+
+extension EnvironmentValues {
+    var ileriSeviye: IleriSeviyeEylemi? {
+        get { self[IleriSeviyeAnahtari.self] }
+        set { self[IleriSeviyeAnahtari.self] = newValue }
+    }
+}
+
 // MARK: - Fontlar
 
 /// Arapça metin fontu. Sistem fontu dışındakiler Fontlar/ klasöründen yüklenir (OFL lisanslı).
@@ -186,7 +201,7 @@ enum MetinFont: String, CaseIterable, Identifiable {
 enum Fontlar {
     /// Paketteki .ttf dosyalarını uygulama süreci için kaydeder.
     static func kaydet() {
-        for url in Bundle.main.urls(forResourcesWithExtension: "ttf", subdirectory: nil) ?? [] {
+        for url in Bundle(for: DuaDepo.self).urls(forResourcesWithExtension: "ttf", subdirectory: nil) ?? [] {
             CTFontManagerRegisterFontsForURL(url as CFURL, .process, nil)
         }
     }

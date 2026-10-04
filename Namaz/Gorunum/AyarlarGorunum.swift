@@ -11,10 +11,24 @@ struct AyarlarGorunum: View {
     @AppStorage(Anahtar.mealGoster) private var mealGoster = true
 
     private let ornek = Veri.sure(112)!.ayetler[0]
+    @Environment(\.ileriSeviye) private var ileriSeviye
 
     var body: some View {
         NavigationStack {
             Form {
+                if let ileriSeviye {
+                    Section {
+                        Button { ileriSeviye.ac() } label: {
+                            Label("İleri seviyeyi aç", systemImage: "arrow.up.forward.circle")
+                        }
+                    } header: {
+                        Text("Maneviyat seviyesi")
+                    } footer: {
+                        Text("İleri seviyede zikir, Kur'an meali ve ezber bölümleri açılır. İstediğin zaman temel seviyeye dönebilirsin.")
+                    }
+                    .listRowBackground(tema.kart)
+                }
+
                 Section("Önizleme") {
                     MetinBlogu(arapca: ornek.arapca, okunus: ornek.okunus, meal: ornek.meal)
                         .padding(.vertical, 6)

@@ -36,7 +36,7 @@ enum Veri {
     static func sure(_ no: Int) -> Sure? { sureler.first { $0.no == no } }
 
     private static func yukle<T: Decodable>(_ ad: String) -> T {
-        let url = Bundle.main.url(forResource: ad, withExtension: "json")!
+        let url = Bundle(for: DuaDepo.self).url(forResource: ad, withExtension: "json")!
         return try! JSONDecoder().decode(T.self, from: Data(contentsOf: url))
     }
 }
