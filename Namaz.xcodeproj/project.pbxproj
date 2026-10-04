@@ -1,0 +1,453 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05D852A8F8157A189ABDFECB /* DualarGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9742B0A7105E78398EC5379 /* DualarGorunum.swift */; };
+		18893D6895CBDF2B8CAE0FE3 /* ScheherazadeNew-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E203C40B901EB105709EF0A6 /* ScheherazadeNew-Regular.ttf */; };
+		294CC021B13D19FF0827AD3F /* Poz.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EE7E4B0980D6CFEA37C28EF /* Poz.swift */; };
+		2FF3841FE02AABD9EA9D4C70 /* Figur.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFE5D5731CCEF516E79272AA /* Figur.swift */; };
+		349033E34B06954FD50127CA /* AmiriQuran-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CBAB1EA455C98831D68CB77A /* AmiriQuran-Regular.ttf */; };
+		3704CAB7BEFB305959D9E67D /* Abdest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F065D825EA3C9A6B1ABDD1F /* Abdest.swift */; };
+		39B58ACC98EA7FD45083CFBE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3947078A76EAD22CB82011E3 /* Assets.xcassets */; };
+		3E0FD8FCC4686DE476D3CF05 /* NamazGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05FDB2D3F9BEF2F2695676E5 /* NamazGorunum.swift */; };
+		41777356D9A610F5C75DF067 /* TesbihatGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F45868551ABDF4E261274CC /* TesbihatGorunum.swift */; };
+		49D8E812D9348899309ECAD9 /* Lora-VF.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5E0299F84CC202C1D8A4C570 /* Lora-VF.ttf */; };
+		4A294A2F883D8B01E98741E5 /* Nunito-VF.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 07141404956DFD2A10D76F37 /* Nunito-VF.ttf */; };
+		5F24628F3642FCFB881F73DD /* AbdestGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14E7B08CE533E97C05A045E6 /* AbdestGorunum.swift */; };
+		6086ECB0FDFA0930D0E3FCA0 /* namaz_dualari.json in Resources */ = {isa = PBXBuildFile; fileRef = FEC1B37D8F7F091BA8850A37 /* namaz_dualari.json */; };
+		65FAA8051CB32BA761F7A394 /* sureler.json in Resources */ = {isa = PBXBuildFile; fileRef = F6C441FFF880F2E0DC2051C3 /* sureler.json */; };
+		6DDBA541CD238082BA07258D /* Namaz.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ACE4FE997245ADF29E747E9 /* Namaz.swift */; };
+		80D7BBAF6AC1EA6603647AB7 /* SurelerGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69D2B07F6B6A94AA5762C369 /* SurelerGorunum.swift */; };
+		833165BF72A66D01703A580B /* AyarlarGorunum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8499D05A17A5EED09B20E3 /* AyarlarGorunum.swift */; };
+		926F811B143D9AC916FA1AA0 /* Bilesenler.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFA56405155B3A93B79C879F /* Bilesenler.swift */; };
+		AB26350081BD0B17714F7F40 /* Ayarlar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 973B8AE13E16F0DA0EB2929C /* Ayarlar.swift */; };
+		B548C18AFE2F329C293DC9FD /* Veri.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07C504A0B9F1504CCB22B25F /* Veri.swift */; };
+		B6D00DDF336FDE9E490A793F /* Lateef-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 434F9B48A2440D508BCC4EE3 /* Lateef-Regular.ttf */; };
+		C9591B5114FC881702582EA4 /* NotoNaskhArabic-VF.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 77815F631CBD7CCA01D2672C /* NotoNaskhArabic-VF.ttf */; };
+		CCCD18DA11766F32D6966CD2 /* NamazApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E2236C0030EFC89B6B6B761 /* NamazApp.swift */; };
+		E5FA121933A129AEF87D72E7 /* Amiri-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F81D5A196AE6847B71328230 /* Amiri-Regular.ttf */; };
+		E66A32E34F5CE986ED97C04C /* ReemKufi-VF.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B835D3F59BE8E42CD2B3D04E /* ReemKufi-VF.ttf */; };
+		EB0D1E996DC590DA82F78ADC /* DuaDepo.swift in Sources */ = {isa = PBXBuildFile; fileRef = F57A75EBED48331FBBFC177E /* DuaDepo.swift */; };
+		F016DAFA17EC9FC4087579CE /* tesbihat.json in Resources */ = {isa = PBXBuildFile; fileRef = 3C0D415CB30FE595D8CB05FA /* tesbihat.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		05FDB2D3F9BEF2F2695676E5 /* NamazGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NamazGorunum.swift; sourceTree = "<group>"; };
+		07141404956DFD2A10D76F37 /* Nunito-VF.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Nunito-VF.ttf"; sourceTree = "<group>"; };
+		07C504A0B9F1504CCB22B25F /* Veri.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Veri.swift; sourceTree = "<group>"; };
+		07D0AA1D23FBF28D8F5D35A9 /* Namaz.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Namaz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0B8499D05A17A5EED09B20E3 /* AyarlarGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AyarlarGorunum.swift; sourceTree = "<group>"; };
+		14E7B08CE533E97C05A045E6 /* AbdestGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AbdestGorunum.swift; sourceTree = "<group>"; };
+		2ACE4FE997245ADF29E747E9 /* Namaz.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Namaz.swift; sourceTree = "<group>"; };
+		3947078A76EAD22CB82011E3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3C0D415CB30FE595D8CB05FA /* tesbihat.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tesbihat.json; sourceTree = "<group>"; };
+		3E2236C0030EFC89B6B6B761 /* NamazApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NamazApp.swift; sourceTree = "<group>"; };
+		3F45868551ABDF4E261274CC /* TesbihatGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TesbihatGorunum.swift; sourceTree = "<group>"; };
+		434F9B48A2440D508BCC4EE3 /* Lateef-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Lateef-Regular.ttf"; sourceTree = "<group>"; };
+		5E0299F84CC202C1D8A4C570 /* Lora-VF.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Lora-VF.ttf"; sourceTree = "<group>"; };
+		5EE7E4B0980D6CFEA37C28EF /* Poz.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Poz.swift; sourceTree = "<group>"; };
+		69D2B07F6B6A94AA5762C369 /* SurelerGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurelerGorunum.swift; sourceTree = "<group>"; };
+		77815F631CBD7CCA01D2672C /* NotoNaskhArabic-VF.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "NotoNaskhArabic-VF.ttf"; sourceTree = "<group>"; };
+		7F065D825EA3C9A6B1ABDD1F /* Abdest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Abdest.swift; sourceTree = "<group>"; };
+		973B8AE13E16F0DA0EB2929C /* Ayarlar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ayarlar.swift; sourceTree = "<group>"; };
+		AFE5D5731CCEF516E79272AA /* Figur.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Figur.swift; sourceTree = "<group>"; };
+		B835D3F59BE8E42CD2B3D04E /* ReemKufi-VF.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ReemKufi-VF.ttf"; sourceTree = "<group>"; };
+		C9742B0A7105E78398EC5379 /* DualarGorunum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DualarGorunum.swift; sourceTree = "<group>"; };
+		CBAB1EA455C98831D68CB77A /* AmiriQuran-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "AmiriQuran-Regular.ttf"; sourceTree = "<group>"; };
+		E203C40B901EB105709EF0A6 /* ScheherazadeNew-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ScheherazadeNew-Regular.ttf"; sourceTree = "<group>"; };
+		F57A75EBED48331FBBFC177E /* DuaDepo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuaDepo.swift; sourceTree = "<group>"; };
+		F6C441FFF880F2E0DC2051C3 /* sureler.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sureler.json; sourceTree = "<group>"; };
+		F81D5A196AE6847B71328230 /* Amiri-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Amiri-Regular.ttf"; sourceTree = "<group>"; };
+		FEC1B37D8F7F091BA8850A37 /* namaz_dualari.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = namaz_dualari.json; sourceTree = "<group>"; };
+		FFA56405155B3A93B79C879F /* Bilesenler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bilesenler.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		18BE90ADE0AB7EA89B57D85B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				07D0AA1D23FBF28D8F5D35A9 /* Namaz.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		431BE248532463CBCC791601 /* Veri */ = {
+			isa = PBXGroup;
+			children = (
+				FEC1B37D8F7F091BA8850A37 /* namaz_dualari.json */,
+				F6C441FFF880F2E0DC2051C3 /* sureler.json */,
+				3C0D415CB30FE595D8CB05FA /* tesbihat.json */,
+			);
+			path = Veri;
+			sourceTree = "<group>";
+		};
+		46FE084040A4096BE25AB076 = {
+			isa = PBXGroup;
+			children = (
+				BA948F5E622994180481DFB4 /* Namaz */,
+				18BE90ADE0AB7EA89B57D85B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		50C46391386AB73CAC0A62D0 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				7F065D825EA3C9A6B1ABDD1F /* Abdest.swift */,
+				973B8AE13E16F0DA0EB2929C /* Ayarlar.swift */,
+				2ACE4FE997245ADF29E747E9 /* Namaz.swift */,
+				5EE7E4B0980D6CFEA37C28EF /* Poz.swift */,
+				07C504A0B9F1504CCB22B25F /* Veri.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		7E3E484B5FC085C76619C796 /* Fontlar */ = {
+			isa = PBXGroup;
+			children = (
+				F81D5A196AE6847B71328230 /* Amiri-Regular.ttf */,
+				CBAB1EA455C98831D68CB77A /* AmiriQuran-Regular.ttf */,
+				434F9B48A2440D508BCC4EE3 /* Lateef-Regular.ttf */,
+				5E0299F84CC202C1D8A4C570 /* Lora-VF.ttf */,
+				77815F631CBD7CCA01D2672C /* NotoNaskhArabic-VF.ttf */,
+				07141404956DFD2A10D76F37 /* Nunito-VF.ttf */,
+				B835D3F59BE8E42CD2B3D04E /* ReemKufi-VF.ttf */,
+				E203C40B901EB105709EF0A6 /* ScheherazadeNew-Regular.ttf */,
+			);
+			path = Fontlar;
+			sourceTree = "<group>";
+		};
+		BA948F5E622994180481DFB4 /* Namaz */ = {
+			isa = PBXGroup;
+			children = (
+				3947078A76EAD22CB82011E3 /* Assets.xcassets */,
+				3E2236C0030EFC89B6B6B761 /* NamazApp.swift */,
+				D68B74DF57941DC33EF69B30 /* Depo */,
+				7E3E484B5FC085C76619C796 /* Fontlar */,
+				F27650BB920143581C77FE48 /* Gorunum */,
+				50C46391386AB73CAC0A62D0 /* Model */,
+				431BE248532463CBCC791601 /* Veri */,
+			);
+			path = Namaz;
+			sourceTree = "<group>";
+		};
+		D68B74DF57941DC33EF69B30 /* Depo */ = {
+			isa = PBXGroup;
+			children = (
+				F57A75EBED48331FBBFC177E /* DuaDepo.swift */,
+			);
+			path = Depo;
+			sourceTree = "<group>";
+		};
+		F27650BB920143581C77FE48 /* Gorunum */ = {
+			isa = PBXGroup;
+			children = (
+				14E7B08CE533E97C05A045E6 /* AbdestGorunum.swift */,
+				0B8499D05A17A5EED09B20E3 /* AyarlarGorunum.swift */,
+				FFA56405155B3A93B79C879F /* Bilesenler.swift */,
+				C9742B0A7105E78398EC5379 /* DualarGorunum.swift */,
+				AFE5D5731CCEF516E79272AA /* Figur.swift */,
+				05FDB2D3F9BEF2F2695676E5 /* NamazGorunum.swift */,
+				69D2B07F6B6A94AA5762C369 /* SurelerGorunum.swift */,
+				3F45868551ABDF4E261274CC /* TesbihatGorunum.swift */,
+			);
+			path = Gorunum;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		45C8023E62D4A2D1934EC24F /* Namaz */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 79B5AAAE0FC9D3E45CFFFE97 /* Build configuration list for PBXNativeTarget "Namaz" */;
+			buildPhases = (
+				074C5BBBB361CD4F0E50FCF9 /* Sources */,
+				02586802492514DEB3A80379 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Namaz;
+			packageProductDependencies = (
+			);
+			productName = Namaz;
+			productReference = 07D0AA1D23FBF28D8F5D35A9 /* Namaz.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C0E1B862AED888B910EFD999 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					45C8023E62D4A2D1934EC24F = {
+						DevelopmentTeam = VS255B42JB;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 893E0C196C2C5A48ADDC46B5 /* Build configuration list for PBXProject "Namaz" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 46FE084040A4096BE25AB076;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 18BE90ADE0AB7EA89B57D85B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				45C8023E62D4A2D1934EC24F /* Namaz */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		02586802492514DEB3A80379 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5FA121933A129AEF87D72E7 /* Amiri-Regular.ttf in Resources */,
+				349033E34B06954FD50127CA /* AmiriQuran-Regular.ttf in Resources */,
+				39B58ACC98EA7FD45083CFBE /* Assets.xcassets in Resources */,
+				B6D00DDF336FDE9E490A793F /* Lateef-Regular.ttf in Resources */,
+				49D8E812D9348899309ECAD9 /* Lora-VF.ttf in Resources */,
+				C9591B5114FC881702582EA4 /* NotoNaskhArabic-VF.ttf in Resources */,
+				4A294A2F883D8B01E98741E5 /* Nunito-VF.ttf in Resources */,
+				E66A32E34F5CE986ED97C04C /* ReemKufi-VF.ttf in Resources */,
+				18893D6895CBDF2B8CAE0FE3 /* ScheherazadeNew-Regular.ttf in Resources */,
+				6086ECB0FDFA0930D0E3FCA0 /* namaz_dualari.json in Resources */,
+				65FAA8051CB32BA761F7A394 /* sureler.json in Resources */,
+				F016DAFA17EC9FC4087579CE /* tesbihat.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		074C5BBBB361CD4F0E50FCF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3704CAB7BEFB305959D9E67D /* Abdest.swift in Sources */,
+				5F24628F3642FCFB881F73DD /* AbdestGorunum.swift in Sources */,
+				AB26350081BD0B17714F7F40 /* Ayarlar.swift in Sources */,
+				833165BF72A66D01703A580B /* AyarlarGorunum.swift in Sources */,
+				926F811B143D9AC916FA1AA0 /* Bilesenler.swift in Sources */,
+				EB0D1E996DC590DA82F78ADC /* DuaDepo.swift in Sources */,
+				05D852A8F8157A189ABDFECB /* DualarGorunum.swift in Sources */,
+				2FF3841FE02AABD9EA9D4C70 /* Figur.swift in Sources */,
+				6DDBA541CD238082BA07258D /* Namaz.swift in Sources */,
+				CCCD18DA11766F32D6966CD2 /* NamazApp.swift in Sources */,
+				3E0FD8FCC4686DE476D3CF05 /* NamazGorunum.swift in Sources */,
+				294CC021B13D19FF0827AD3F /* Poz.swift in Sources */,
+				80D7BBAF6AC1EA6603647AB7 /* SurelerGorunum.swift in Sources */,
+				41777356D9A610F5C75DF067 /* TesbihatGorunum.swift in Sources */,
+				B548C18AFE2F329C293DC9FD /* Veri.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4DF7F3AF1D6C1009076ACB40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = VS255B42JB;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A3258B5B36999FBD91552DF3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Namaz;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ozden.namaz;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		DF0BE86037EC49B11E051581 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Namaz;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ozden.namaz;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FEEE81695D5A0077D909F9A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = VS255B42JB;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		79B5AAAE0FC9D3E45CFFFE97 /* Build configuration list for PBXNativeTarget "Namaz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A3258B5B36999FBD91552DF3 /* Debug */,
+				DF0BE86037EC49B11E051581 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		893E0C196C2C5A48ADDC46B5 /* Build configuration list for PBXProject "Namaz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DF7F3AF1D6C1009076ACB40 /* Debug */,
+				FEEE81695D5A0077D909F9A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C0E1B862AED888B910EFD999 /* Project object */;
+}
